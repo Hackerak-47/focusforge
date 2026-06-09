@@ -21,7 +21,7 @@ export default function Dashboard() {
   useEffect(() => {
     const fetchStats = async () => {
       try {
-        const res = await fetch("http://localhost:5000/api/user/me", {
+        const res = await fetch("/api/user/me", {
           headers: { Authorization: "Bearer " + localStorage.getItem("token") }
         });
         if (res.ok) {

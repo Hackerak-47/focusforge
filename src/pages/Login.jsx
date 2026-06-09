@@ -15,7 +15,7 @@ export default function Login() {
     e.preventDefault();
     if (!email || !password) return alert("Please enter both email and password.");
     try {
-      const res = await fetch("http://localhost:5000/api/auth/login", {
+      const res = await fetch("/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password })
@@ -32,7 +32,7 @@ export default function Login() {
     e.preventDefault();
     if (!name || !email || !password) return alert("All fields required");
     try {
-      const res = await fetch("http://localhost:5000/api/auth/register", {
+      const res = await fetch("/api/auth/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name, email, password })

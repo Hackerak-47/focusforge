@@ -36,7 +36,7 @@ export default function Pomodoro() {
       const elapsed = Math.floor((Date.now() - startedAt) / 1000);
       if (elapsed >= 60) {
         try {
-          await fetch("http://localhost:5000/api/focus/complete", {
+          await fetch("/api/focus/complete", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",
